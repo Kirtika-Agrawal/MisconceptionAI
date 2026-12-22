@@ -1,0 +1,24 @@
+id,topic,question_type,question,answer,label
+1,Computer Networks,written,What does DNS do?,"DNS stands for Data Network System and it stores files",definition_error
+2,Computer Networks,written,What does DNS do?,"DNS is a protocol that encrypts data between browser and server",definition_error
+3,Computer Networks,written,What does DNS do?,"DNS is the hardware that gives an IP address to every computer",definition_error
+4,Computer Networks,written,What does DNS do?,"DNS assigns IP addresses to devices just like DHCP does",concept_confusion
+5,Computer Networks,written,What does DNS do?,"DNS and DHCP are the same thing, both give you an IP address",concept_confusion
+6,Computer Networks,written,What does DNS do?,"DNS gives your computer a new IP when it joins the network",concept_confusion
+7,Computer Networks,written,What does DNS do?,"DNS converts names to addresses",partial_understanding
+8,Computer Networks,written,What does DNS do?,"DNS helps to find websites",partial_understanding
+9,Computer Networks,written,What does DNS do?,"It translates domain names but I am not sure to what",partial_understanding
+10,Computer Networks,written,What does DNS do?,"dns is something about internet",unclear
+11,Computer Networks,written,What does DNS do?,"I do not remember",unclear
+12,Computer Networks,written,What does DNS do?,"it is used in networking",unclear
+13,Computer Networks,written,What does DNS do?,"DNS is a database of names that maps domain names to IP addresses",correct
+14,Computer Networks,written,What does DNS do?,"DNS resolves a website name like google.com into its IP address",correct
+15,Computer Networks,written,What does DNS do?,"DNS is the system that translates human readable domain names into IP addresses",correct
+16,Computer Networks,written,What does DNS do?,"DNS stands for Domain Name Server and it blocks viruses",definition_error
+17,Computer Networks,written,What does DNS do?,"DNS is a type of firewall that protects the network",definition_error
+18,Computer Networks,written,What does DNS do?,"DHCP and DNS both hand out IP addresses to computers",concept_confusion
+19,Computer Networks,written,What does DNS do?,"DNS is used to automatically configure the IP of a device like DHCP",concept_confusion
+20,Computer Networks,written,What does DNS do?,"DNS is related to names of websites",partial_understanding
+21,Computer Networks,written,What does DNS do?,"It maps something on the internet",partial_understanding
+22,Computer Networks,written,What does DNS do?,"not sure what this is",unclear
+23,Computer Networks,written,What does DNS do?,"something with servers maybe",unclear
