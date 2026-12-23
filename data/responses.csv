@@ -22,3 +22,38 @@ id,topic,question_type,question,answer,label
 21,Computer Networks,written,What does DNS do?,"It maps something on the internet",partial_understanding
 22,Computer Networks,written,What does DNS do?,"not sure what this is",unclear
 23,Computer Networks,written,What does DNS do?,"something with servers maybe",unclear
+24,Computer Networks,written,What is the difference between TCP and UDP?,"TCP is connection oriented and reliable with acknowledgements, while UDP is connectionless and faster but does not guarantee delivery",correct
+25,Computer Networks,written,What is the difference between TCP and UDP?,"TCP sets up a connection and retransmits lost packets; UDP just sends datagrams without checking if they arrive",correct
+26,Computer Networks,written,What is the difference between TCP and UDP?,"TCP gives reliable ordered delivery, UDP is unreliable but has less overhead so it is used for streaming and DNS",correct
+27,Computer Networks,written,What is the difference between TCP and UDP?,"TCP stands for Transfer Control Packet and UDP stands for User Data Packet",definition_error
+28,Computer Networks,written,What is the difference between TCP and UDP?,"TCP is a type of cable and UDP is a type of wireless connection",definition_error
+29,Computer Networks,written,What is the difference between TCP and UDP?,"UDP is just an encrypted version of TCP",definition_error
+30,Computer Networks,written,What is the difference between TCP and UDP?,"TCP is the one that finds the IP address of a website and UDP is the one that sends the data",concept_confusion
+31,Computer Networks,written,What is the difference between TCP and UDP?,"TCP and UDP both route packets between different networks, like IP does",concept_confusion
+32,Computer Networks,written,What is the difference between TCP and UDP?,"TCP works at the network layer and UDP works at the data link layer",concept_confusion
+33,Computer Networks,written,What is the difference between TCP and UDP?,"TCP is reliable",partial_understanding
+34,Computer Networks,written,What is the difference between TCP and UDP?,"UDP is faster than TCP",partial_understanding
+35,Computer Networks,written,What is the difference between TCP and UDP?,"TCP makes a connection but I do not remember what UDP does",partial_understanding
+36,Computer Networks,written,What is the difference between TCP and UDP?,"both are protocols",unclear
+37,Computer Networks,written,What is the difference between TCP and UDP?,"I have studied this but cannot recall",unclear
+38,Computer Networks,written,What is the difference between TCP and UDP?,"used for sending things over the internet",unclear
+39,Computer Networks,written,What is the difference between TCP and UDP?,"For a live video call we should use TCP because it guarantees every packet arrives so there will be no lag",application_error
+40,Computer Networks,written,What is the difference between TCP and UDP?,"A bank transaction should use UDP because it is faster",application_error
+41,Computer Networks,written,What is the difference between TCP and UDP?,"Use UDP to download a software installer because speed matters more than getting every byte",application_error
+42,Computer Networks,written,What does ARP do?,"ARP maps an IP address to the MAC address of a device on the same local network",correct
+43,Computer Networks,written,What does ARP do?,"When a host knows the IP of the destination but not its MAC, it broadcasts an ARP request and the owner replies with its MAC address",correct
+44,Computer Networks,written,What does ARP do?,"ARP resolves IP addresses into physical hardware addresses within a LAN and stores them in an ARP cache",correct
+45,Computer Networks,written,What does ARP do?,"ARP stands for Address Routing Protocol and it decides the best path for packets",definition_error
+46,Computer Networks,written,What does ARP do?,"ARP is a security protocol that encrypts the MAC address of every device",definition_error
+47,Computer Networks,written,What does ARP do?,"ARP is the hardware table inside a router that stores all websites",definition_error
+48,Computer Networks,written,What does ARP do?,"ARP converts domain names like google.com into IP addresses",concept_confusion
+49,Computer Networks,written,What does ARP do?,"ARP gives a new IP address to a device when it joins the network, same as DHCP",concept_confusion
+50,Computer Networks,written,What does ARP do?,"ARP is used to check if a host is reachable by sending echo requests, like ping",concept_confusion
+51,Computer Networks,written,What does ARP do?,"ARP is used to find addresses",partial_understanding
+52,Computer Networks,written,What does ARP do?,"it works with MAC address",partial_understanding
+53,Computer Networks,written,What does ARP do?,"ARP sends a broadcast message in the network but I forgot why",partial_understanding
+54,Computer Networks,written,What does ARP do?,"it is a protocol",unclear
+55,Computer Networks,written,What does ARP do?,"we did this in lab but dont remember",unclear
+56,Computer Networks,written,What does ARP do?,"something related to network and devices",unclear
+57,Computer Networks,written,What does ARP do?,"To open a website on another network, my computer uses ARP to find the MAC address of the web server directly",application_error
+58,Computer Networks,written,What does ARP do?,"ARP broadcast requests will travel across the router to reach hosts on any other network in the world",application_error
